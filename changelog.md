@@ -1,3 +1,19 @@
+# 1.1.0
+
+* fixed app name not showing on some launchers
+* PodciniLib upped to 1.1.10, NPEConnector to 1.2.0
+* no longer directly depend on NewPipeExtractor
+* Kotlin upped to 2.5.0
+* dependencies update
+
+# 1.0.12
+
+* when a media has too many audio streams, full sets are sent for the preferred locales, and only one stream for all other locales
+* fixed app name not showing on some launchers
+* PodciniLib upped to 1.1.10
+* Kotlin upped to 2.5.0
+* dependencies update
+
 # 1.0.11
 
 * updated main screen message

@@ -1,8 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
+        android:name="ac.amalfi.cloudsound.CloudSoundApp"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
         android:allowBackup="false"
-        android:label="CloudSound"
         android:supportsRtl="true">
 
         <activity
